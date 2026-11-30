@@ -2890,5 +2890,49 @@
   {
     "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
     "date": "2026-11-29"
+  },
+  {
+    "url": "https://huggingface.co/ai-sage/GigaAM-v4",
+    "date": "2026-11-30"
+  },
+  {
+    "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+    "date": "2026-11-30"
+  },
+  {
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ecr-public-premium-content",
+    "date": "2026-11-30"
+  },
+  {
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-tables-direct-streaming-ingestion/",
+    "date": "2026-11-30"
+  },
+  {
+    "url": "https://example.com/critique-first-prompting",
+    "date": "2026-11-30"
+  },
+  {
+    "url": "https://example.com/triage-prompting",
+    "date": "2026-11-30"
+  },
+  {
+    "url": "https://example.com/rollback-prompting",
+    "date": "2026-11-30"
+  },
+  {
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-runtime-x86-support/",
+    "date": "2026-11-30"
+  },
+  {
+    "url": "https://www.techmeme.com/261130/p10#a261130p10",
+    "date": "2026-11-30"
+  },
+  {
+    "url": "https://www.techmeme.com/261130/p2#a261130p2",
+    "date": "2026-11-30"
+  },
+  {
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-files-mount-agents-outside-vpc/",
+    "date": "2026-11-30"
   }
 ]
