@@ -3446,5 +3446,45 @@
   {
     "url": "https://status.openai.com//incidents/01M9VE1PE09RNXST33PT0ZTXPT",
     "date": "2026-12-15"
+  },
+  {
+    "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-local-zones-istanbul-hanoi/",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-s3-requester-pays/",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://www.marktechpost.com/2026/12/16/nvidia-nemotron-3-5-decision-open-8b-model/",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://openrouter.ai/models/google/lyria-4",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://www.finextra.com/pressarticle/111979/gigs-crosses-100m-arr-hires-leaders-from-openai-ramp-apple-and-meta?utm_medium=rssfinextrafeed&utm_source=finextrafeed",
+    "date": "2026-12-16"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+    "date": "2026-12-16"
   }
 ]
