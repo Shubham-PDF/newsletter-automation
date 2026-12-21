@@ -3646,5 +3646,49 @@
   {
     "url": "https://status.claude.com/incidents/km1ylh66ddcx",
     "date": "2026-12-20"
+  },
+  {
+    "url": "https://huggingface.co/jesdga/Mistral-5-Nano-Basalt",
+    "date": "2026-12-21"
+  },
+  {
+    "url": "https://newreleases.io/project/github/NousResearch/hermes-agent/release/canary.20261221T065238Z-v1.0.8",
+    "date": "2026-12-21"
+  },
+  {
+    "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.17",
+    "date": "2026-12-21"
+  },
+  {
+    "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.7.1",
+    "date": "2026-12-21"
+  },
+  {
+    "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.9.2",
+    "date": "2026-12-21"
+  },
+  {
+    "url": "https://www.infoq.com/news/2026/12/copilot-fusion-orchestration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering-news",
+    "date": "2026-12-21"
+  },
+  {
+    "url": "https://polylog.news/ai/2026-12-21/nvidia-open-sources-noca-a-computer-use-agent-that-moves-the",
+    "date": "2026-12-21"
+  },
+  {
+    "url": "https://www.techmeme.com/261221/p1#a261221p1",
+    "date": "2026-12-21"
+  },
+  {
+    "url": "https://ai-digest.fjgarciahurtado.com/sources/2026/12/2026-12-21-microsoft-agent-framework-1-29/",
+    "date": "2026-12-21"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+    "date": "2026-12-21"
+  },
+  {
+    "url": "https://www.techmeme.com/261221/p6#a261221p6",
+    "date": "2026-12-21"
   }
 ]
